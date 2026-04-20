@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Partner Lab 2</title>
+        <link rel="stylesheet" href="styles.css"> 
+    </head>
+    <header>
+        <nav class="top-nav">
+            <a href="../../index.html">Back to Portfolio</a>
+        </nav>
+    </header>
+    <body id="body">
+        <div class="structure">
+            <h1 id="helloOutput" >Hello User!</h1>
+            <p id="messageOutput" >Welcome to your very own customizable page! Play around with the different options and create your masterpiece!</p>
+            
+            <input type="text" id="name" placeholder="Enter your name here" >
+            <br>
+            <input type="text" id="message" placeholder="Enter your message here" >
+            <br>
+            <select id="color" >
+                <option value="white">Select a color</option>
+                <option value="red">Red</option>
+                <option value="blue">Blue</option>
+                <option value="green">Green</option>
+                <option value="yellow">Yellow</option>
+                <option value="purple">Purple</option>
+            </select>
+            <br>
+            <button id="submit" onclick="updateUser()" >Submit</button>
+            <br >
+        </div>
+        <script src="script.js"></script>
+    </body>
+        
+</html>

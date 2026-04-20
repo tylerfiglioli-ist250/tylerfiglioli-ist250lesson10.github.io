@@ -1,0 +1,81 @@
+body {
+    font-family: arial;
+    color: black;
+    background-color: lightblue;
+}
+
+header {
+    background-color: darkblue;
+    color: white;
+    padding: 10px;
+}
+
+nav a {
+    color: lightblue;
+    font-weight: bold;
+}
+
+table {
+    border: 1px solid black;
+    margin: 20px;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: darkblue;
+    color: white;
+}
+
+.featured-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    align-items: center;
+    padding: 20px;
+}
+
+.album {
+    transition: transform 0.3s ease;
+}
+
+.album:hover {
+    transform: translateY(40px) scale(1.2);
+}
+
+.sidebar {
+    width: 300px;
+    float: right;
+    background-color: white;
+    padding: 10px;
+    margin: 20px;
+    border: 1px solid black;
+}
+
+.main-text {
+    margin: 20px;
+    position: relative
+}
+
+.absolute-box {
+    position: absolute;
+    bottom: -100px;
+    background: orange;
+    padding: 10px;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+footer {
+    background-color: gray;
+    color: black;
+    padding: 10px;
+    text-align: center;
+    margin-top: 40px;
+}

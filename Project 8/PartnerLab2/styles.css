@@ -1,0 +1,33 @@
+.structure {
+    text-align: center;
+}
+
+br {
+    margin: 10px 0;
+}
+
+button {
+    padding: 12px 30px;
+    margin: 15px 0;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+h1 {
+    color: darkgrey;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #666;
+    margin-bottom: 10px;
+}
